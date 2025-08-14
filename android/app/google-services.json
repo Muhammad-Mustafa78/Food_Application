@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611169167033",
+    "project_id": "foodgo-a38d6",
+    "storage_bucket": "foodgo-a38d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611169167033:android:e410bdabd1304a97b3dd68",
+        "android_client_info": {
+          "package_name": "com.example.food_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYtrWk-vKjP8dvq2d1Xk3vQKcUzingEFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
